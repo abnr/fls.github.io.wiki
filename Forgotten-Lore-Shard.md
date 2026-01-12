@@ -7,6 +7,7 @@ Nessa fase do FLS estamos usando o máximo possível de ferramentas gratuitas e 
 ## Lore
 
 ## Atualizações
+[História do FLS](https://github.com/abnr/fls.github.io/wiki/Hist%C3%B3ria-do-FLS)
 
 ## Outros Links
 
